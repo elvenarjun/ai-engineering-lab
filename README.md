@@ -31,6 +31,10 @@ I'm a senior integration engineer. I've spent years building and running enterpr
 | 03 | [RAG](03-rag/) | Ingestion, embeddings and retrieval over documents | Python, vector store, AWS | 🚧 Planned |
 | 04 | [Tool agent](04-tool-agent/) | Agent that calls tools in a loop, with guardrails | Python, Anthropic SDK | 🚧 Planned |
 
+## Flagship project
+
+**[NZ Power Market Analyst](https://github.com/elvenarjun/nz-power-analyst)** lives in its own repo: an AI assistant over public NZ electricity market data, built in stages (EMI ingestion, MCP server, agent, RAG, evals, AWS deployment). This repo stays for smaller learning exercises.
+
 ## Repo conventions
 
 See [CLAUDE.md](CLAUDE.md). Each project is self-contained, with its own README and dependencies. Configuration comes from `.env` (see `.env.example`). Python is linted with ruff in CI.
