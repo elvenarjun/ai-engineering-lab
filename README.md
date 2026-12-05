@@ -30,6 +30,9 @@ I'm a senior integration engineer. I've spent years building and running enterpr
 | 02 | [MCP server](02-mcp-server/) | Expose an integration-style backend to Claude via MCP | Python, MCP SDK | 🚧 Planned |
 | 03 | [RAG](03-rag/) | Ingestion, embeddings and retrieval over documents | Python, vector store, AWS | 🚧 Planned |
 | 04 | [Tool agent](04-tool-agent/) | Agent that calls tools in a loop, with guardrails | Python, Anthropic SDK | 🚧 Planned |
+| 05 | [EMI ingest](05-emi-ingest/) | Load NZ wholesale electricity prices and generation from EMI into Postgres | Java 25, Spring Boot 4, Spring Batch, Postgres | 🔨 In progress |
+
+Projects 05 onward build towards **NZ Power Market Analyst**, an AI assistant over public NZ electricity market data. See the [design doc and roadmap](docs/nz-power-market-analyst.md).
 
 ## Repo conventions
 
